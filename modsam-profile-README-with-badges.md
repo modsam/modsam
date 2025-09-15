@@ -1,6 +1,12 @@
 # 👋 Hi, I’m Modsam (Samuel Akpo)
 
-**DevOps & Cloud Engineer • AWS Solutions Architect Associate • Terraform Associate**
+**DevOps & Cloud Engineer • AWS Solutions Architect Associate • Terraform Associate**  
+
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazon-aws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-623CE4?logo=terraform)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-EKS-326CE5?logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?logo=github-actions&logoColor=white)
 
 ---
 
